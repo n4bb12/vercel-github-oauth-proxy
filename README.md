@@ -14,7 +14,7 @@
   <a href="https://raw.githubusercontent.com/n4bb12/vercel-github-oauth-proxy/main/LICENSE">
     <img alt="License" src="https://img.shields.io/badge/license-ISC-blue?style=flat-square&logo=github">
   </a>
-  
+
   <a href="https://github.com/n4bb12/vercel-github-oauth-proxy/issues/new/choose">
     <img alt="Issues" src="https://img.shields.io/badge/github-create%20issue-brightgreen?style=flat-square&logo=github">
   </a>

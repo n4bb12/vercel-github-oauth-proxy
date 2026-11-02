@@ -24,8 +24,8 @@
   "scripts": {
     "build": "tsc",
     "check": "tsc --noEmit",
-    "fix": "bun install && bun format && bun check",
-    "format": "prettier --write .",
+    "fix": "bun install && bun fmt && bun check",
+    "format": "bun fmt",
     "prepack": "bun run build"
   },
   "dependencies": {
@@ -38,7 +38,6 @@
   "devDependencies": {
     "@types/node": "^25",
     "@vercel/node": "^5.6.3",
-    "prettier": "^3.8.1",
     "release-it": "^19.2.4",
     "typescript": "^5.9.3",
     "vercel": "^50.17.1"

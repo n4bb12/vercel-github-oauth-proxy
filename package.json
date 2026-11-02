@@ -23,7 +23,7 @@
   ],
   "scripts": {
     "build": "tsc",
-    "check": "tsc --noEmit",
+    "check": "bun check",
     "fix": "bun install && bun fmt && bun check",
     "format": "bun fmt",
     "prepack": "bun run build"
